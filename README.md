@@ -62,3 +62,4 @@ Set the correct source mode first and save your own default with the expansion d
 Waves Primary Source Expander is a product of Waves Audio. Product names and trademarks belong to their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour can differ between versions.
 
 <!-- m:53fa492826 -->
+
